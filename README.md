@@ -1,6 +1,13 @@
 # SharePort
 
 Send files between any two devices with a 6-digit code or QR scan.
+# Demo
+---
+![images](demo/sp1.PNG)
+---
+---
+![images](demo/sp2.PNG)
+---
 
 ## Run
     npm install
